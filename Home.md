@@ -1,5 +1,5 @@
 ## play this program
-[play](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/Application.java)
+- [play program](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/Application.java)
 
 
 
