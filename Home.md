@@ -1,5 +1,5 @@
-1. ## play this program
-- [play program](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/Application.java)
+1. ## Execute this program
+- [Execute program](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/Application.java)
 + [실행 결과](https://github.com/rbghrla/Calculate-subway-distance#%EC%97%AD-%EA%B4%80%EB%A6%AC)
 
 
