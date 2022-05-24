@@ -13,6 +13,6 @@
 
 3. ## Exception
 
-+[No such choice](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/exception/NoSuchChoiceException.java) 
++ [No such choice](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/exception/NoSuchChoiceException.java) 
 
-(선택할 수 없는 기능)
+### (선택할 수 없는 기능)
