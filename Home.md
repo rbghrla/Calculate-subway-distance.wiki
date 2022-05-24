@@ -31,7 +31,7 @@
 
 [program view](https://github.com/rbghrla/precourse-subway/tree/main/src/main/java/subway/view)
 
-4-1 [거리별 말 출력](https://github.com/rbghrla/Calculate-subway-distance/blob/main/src/main/java/subway/view/OutputView.java) 
+4-1 [거리별 메세지 출력](https://github.com/rbghrla/Calculate-subway-distance/blob/main/src/main/java/subway/view/OutputView.java) 
 
 5. ## Others
 
