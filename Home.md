@@ -1,11 +1,7 @@
-1. ## Subway Section
+1. ## Subway Domian
 
-[Section](https://github.com/rbghrla/precourse-subway/tree/main/src/main/java/subway/domain/Section)
+[Subway Section](https://github.com/rbghrla/precourse-subway/tree/main/src/main/java/subway/domain/Section)
 
-2. ## Subway Line
+[Subway Line](https://github.com/rbghrla/precourse-subway/tree/main/src/main/java/subway/domain/line)
 
-[Line](https://github.com/rbghrla/precourse-subway/tree/main/src/main/java/subway/domain/line)
-
-3. ## Subway Station
-
-[Station](https://github.com/rbghrla/precourse-subway/tree/main/src/main/java/subway/domain/station)
+[Subway Station](https://github.com/rbghrla/precourse-subway/tree/main/src/main/java/subway/domain/station)
