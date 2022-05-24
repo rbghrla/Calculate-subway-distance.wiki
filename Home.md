@@ -14,15 +14,19 @@
 3. ## Exception
 
 + [No such choice](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/exception/NoSuchChoiceException.java) 
+                ↑
 ##### (선택할 수 없는 기능)
 
 - [No such Line](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/exception/NoSuchLineException.java)
+               ↑
 ##### (존재 하지 않는 노선)
 
 + [No such Staiton](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/exception/NoSuchStationException.java)
+               ↑
 ##### (존재 하지 않는 역)
 
 - [Same station](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/exception/SameStationException.java)
+               ↑
 ##### (출발역과 도착역이 동일)
 
 
@@ -32,8 +36,8 @@
 
 5. Others
 
-1. #### 다중 그래프 (multi graph) 를 이용한 거리계산 코드.
+* #### 다중 그래프 (multi graph) 를 이용한 거리계산 코드.
 [multi graph](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/domain/Section/SectionRepository.java)
 
-2. #### 자신의 지역 지하철로 이름을 변경 하고 싶은 경우.
+* #### 자신의 지역 지하철로 이름을 변경 하고 싶은 경우.
 [switch name](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/domain/station/StationRepository.java)
