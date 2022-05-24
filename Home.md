@@ -31,6 +31,7 @@
 
 [program view](https://github.com/rbghrla/precourse-subway/tree/main/src/main/java/subway/view)
 
+4-1 ## [거리별 말 출력](https://github.com/rbghrla/Calculate-subway-distance/blob/main/src/main/java/subway/view/OutputView.java) 
 5. ## Others
 
 * #### 다중 그래프 (multi graph) 를 이용한 거리계산 코드.
