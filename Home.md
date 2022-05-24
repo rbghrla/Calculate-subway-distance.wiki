@@ -27,7 +27,7 @@
 
 
 
-4. ## Start and End Program
+4. ## Inputs and outputs
 
 [program view](https://github.com/rbghrla/precourse-subway/tree/main/src/main/java/subway/view)
 
