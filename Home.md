@@ -14,5 +14,13 @@
 3. ## Exception
 
 + [No such choice](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/exception/NoSuchChoiceException.java) 
-
 ##### (선택할 수 없는 기능)
+
+- [No such Line](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/exception/NoSuchLineException.java)
+##### (존재 하지 않는 노선)
+
++ [No such Staiton](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/exception/NoSuchStationException.java)
+##### (존재 하지 않는 역)
+
+- [Same station](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/exception/SameStationException.java)
+##### (출발역과 도착역이 동일)
