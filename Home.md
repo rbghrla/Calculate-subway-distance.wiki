@@ -36,7 +36,7 @@
 5. ## Others
 
 * #### 다중 그래프 (multi graph) 를 이용한 거리계산 코드.
-[multi graph](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/domain/Section/SectionRepository.java)
+[multi graph](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/domain/section/SectionRepository.java)
 
 * #### 자신의 지역 지하철로 이름을 변경 하고 싶은 경우.
 [switch name](https://github.com/rbghrla/precourse-subway/blob/main/src/main/java/subway/domain/station/StationRepository.java)
